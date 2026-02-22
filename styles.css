@@ -1,0 +1,22 @@
+:root{--bg:#f6fffa;--panel:#e9fff0;--text:#0b3d24;--muted:#2f6b48;--accent:#16a34a;--accent-700:#15803d}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:var(--text);background:linear-gradient(180deg, #f2fff6 0%, var(--bg) 100%);}
+.deck{max-width:1100px;margin:18px auto;padding:12px;display:flex;flex-direction:column;gap:12px}
+.deck-header{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;background:var(--panel);border-radius:10px;box-shadow:0 2px 8px rgba(6,95,70,0.06)}
+.deck-title{font-weight:700;color:var(--accent);font-size:1.05rem}
+.controls{display:flex;align-items:center;gap:8px}
+.controls button{background:var(--accent);color:white;border:none;padding:8px 12px;border-radius:8px;font-size:1rem;cursor:pointer}
+.controls button:active{transform:translateY(1px)}
+.progress{min-width:72px;text-align:center;padding:6px 10px;border-radius:8px;background:rgba(22,163,74,0.08);color:var(--muted);font-weight:600}
+.stage{min-height:360px;border-radius:12px;padding:18px;background:linear-gradient(180deg,#ffffff,#f8fffb);box-shadow:0 6px 22px rgba(6,95,70,0.05);display:flex;align-items:center;justify-content:center}
+.slides{width:100%;height:100%;position:relative;overflow:hidden}
+.slide{position:absolute;inset:0;padding:28px 36px;display:flex;flex-direction:column;gap:14px;transition:transform 320ms ease,opacity 320ms ease;opacity:0;transform:translateX(24px);}
+.slide.active{opacity:1;transform:none}
+.slide .title{font-size:1.6rem;font-weight:700;color:var(--accent-700)}
+.slide .subtitle{color:var(--muted);font-size:0.95rem}
+.bullets{margin:0;padding-left:18px;color:#0f3f2a}
+.bullets li{margin:8px 0;line-height:1.45}
+.speaker{margin-top:auto;padding-top:8px;border-top:1px dashed rgba(10,60,30,0.06);color:var(--muted);font-size:0.95rem}
+.deck-footer{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;border-radius:10px;background:transparent;color:var(--muted)}
+@media (max-width:720px){.deck{margin:8px;padding:8px}.slide{padding:18px}.slide .title{font-size:1.25rem}.controls button{padding:8px}.stage{min-height:420px}}
